@@ -3,9 +3,6 @@ const elementData = new Map();
 const button1 = document.querySelector("#btn1");
 const button2 = document.querySelector("#btn2");
 
-const button1 = document.querySelector("#btn1");
-const button2 = document.querySelector("#btn2");
-
 button1.addEventListener("click", () => {
   const data = elementData.get(button1);
   data.clicks++;
